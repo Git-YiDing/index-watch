@@ -1,31 +1,17 @@
 {
   "mode": "collected",
   "status": "partial",
-  "last_attempt_at": "2026-11-29T15:30:17+08:00",
+  "last_attempt_at": "2026-11-30T16:27:01+08:00",
   "last_success_at": null,
   "source": "eastmoney",
-  "succeeded": 39,
+  "succeeded": 52,
   "partial": 1,
-  "failed": 13,
+  "failed": 0,
   "total": 53,
-  "reference_updated": 40,
+  "reference_updated": 53,
   "alipay_status": "not_connected",
   "alipay_records_accepted": 0,
-  "message": "公开来源：完整成功 39/53，部分成功 1，失败 13。支付宝记录单独核验；未知不会自动变成可买。",
+  "message": "公开来源：完整成功 52/53，部分成功 1，失败 0。支付宝记录单独核验；未知不会自动变成可买。",
   "warnings": [],
-  "errors": {
-    "018738": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "000834": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "018043": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "018044": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "270042": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "015299": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "015300": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "161130": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "012870": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "016532": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "021838": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "016055": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
-    "019548": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained."
-  }
+  "errors": {}
 }
