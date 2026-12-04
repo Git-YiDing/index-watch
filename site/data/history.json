@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-04T09:07:43+08:00",
+    "type": "run",
+    "title": "公开数据检查存在缺失",
+    "description": "公开来源：完整成功 52/53，部分成功 1，失败 0。支付宝记录单独核验；未知不会自动变成可买。"
+  },
+  {
+    "date": "2026-12-04T09:07:43+08:00",
+    "type": "reference",
+    "code": "270042",
+    "title": "270042 广发纳斯达克100ETF联接 A · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "status": {
+        "before": "paused",
+        "after": "limited"
+      },
+      "daily_limit": {
+        "before": 0,
+        "after": 5.0
+      }
+    }
+  },
+  {
+    "date": "2026-12-04T09:07:43+08:00",
+    "type": "reference",
+    "code": "006479",
+    "title": "006479 广发纳斯达克100ETF联接 C · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "status": {
+        "before": "paused",
+        "after": "limited"
+      },
+      "daily_limit": {
+        "before": 0,
+        "after": 5.0
+      }
+    }
+  },
+  {
     "date": "2026-12-03T05:39:27+08:00",
     "type": "run",
     "title": "公开数据检查存在缺失",
