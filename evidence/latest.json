@@ -1,9 +1,9 @@
 {
-  "checked_at": "2026-12-23T21:51:46+08:00",
+  "checked_at": "2026-12-24T14:08:45+08:00",
   "source": "https://fundf10.eastmoney.com",
   "facts": {
     "017641": {
-      "sha256": "6ed86c1a3cf754a3928a40ff63c7bb42af58381617806c04157b5ed2335fbf83",
+      "sha256": "814d0617c54a1c6fca6f408511c8d11a13a5462749367c267e5b9c08dafe6d80",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -22,7 +22,7 @@
       "warnings": []
     },
     "019305": {
-      "sha256": "246d13246949d6a254a8c5bb661e51f8cbfee8a9b81d602334266d972d2dc641",
+      "sha256": "f731e32428efd5fe1b2fd09b763c0428b6b7bb9d211ea58185d7f3d7c13ef455",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -136,7 +136,7 @@
       "warnings": []
     },
     "018064": {
-      "sha256": "14e5f2229b8f454be0435069634230f5daa94c2174149b54b5810979b6e15fce",
+      "sha256": "91105d4368a03f1f3bda84cf81509a6666ac2538eb4c6ac6717c53230acd53fb",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -154,27 +154,8 @@
       },
       "warnings": []
     },
-    "018065": {
-      "sha256": "0a04d2da49fe6914b294946a6daa61079ba630c003376ee2a82bb384d36a79cf",
-      "reference": {
-        "status": "paused",
-        "daily_limit": 0,
-        "unlimited": false,
-        "source_displayed_limit": 100.0,
-        "raw_status": "暂停申购",
-        "raw_limit": "100.00元"
-      },
-      "fees": {
-        "management": 0.6,
-        "custody": 0.15,
-        "sales": 0.3,
-        "total": 1.05,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
     "161125": {
-      "sha256": "cb8c6a23fd15da4bd3522d4318726714c41ef7005d2f3312add5d387672f373b",
+      "sha256": "0e85371efb8f5692f93d29b4752dc2f3ab44a4e955737f878e9da50136de974f",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -189,6 +170,25 @@
         "sales": 0.0,
         "total": 1.0,
         "subscription_standard": 1.2
+      },
+      "warnings": []
+    },
+    "018065": {
+      "sha256": "7c254aa082baf21dce1a06fa14def1a2368197555fc6cdcee0493d49ef549dd8",
+      "reference": {
+        "status": "paused",
+        "daily_limit": 0,
+        "unlimited": false,
+        "source_displayed_limit": 100.0,
+        "raw_status": "暂停申购",
+        "raw_limit": "100.00元"
+      },
+      "fees": {
+        "management": 0.6,
+        "custody": 0.15,
+        "sales": 0.3,
+        "total": 1.05,
+        "subscription_standard": 0.0
       },
       "warnings": []
     },
@@ -212,7 +212,7 @@
       "warnings": []
     },
     "012860": {
-      "sha256": "7f730e6c562d3e2be6d40003312d1fccc6474ed3319f201e967e088962b539d1",
+      "sha256": "04bdcf4506b0ccad22958bca1d427b005da89eb8e2cb0908bdd36266b0328e35",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -226,25 +226,6 @@
         "custody": 0.2,
         "sales": 0.35,
         "total": 1.35,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
-    "022523": {
-      "sha256": "bee6c85d10d18a2d291b21c2dfcc540d74f9e2418bfda0bcb551dac0d396abd3",
-      "reference": {
-        "status": "limited",
-        "daily_limit": null,
-        "unlimited": false,
-        "source_displayed_limit": null,
-        "raw_status": "限大额",
-        "raw_limit": null
-      },
-      "fees": {
-        "management": 0.6,
-        "custody": 0.2,
-        "sales": 0.25,
-        "total": 1.05,
         "subscription_standard": 0.0
       },
       "warnings": []
@@ -268,8 +249,27 @@
       },
       "warnings": []
     },
+    "022523": {
+      "sha256": "bee6c85d10d18a2d291b21c2dfcc540d74f9e2418bfda0bcb551dac0d396abd3",
+      "reference": {
+        "status": "limited",
+        "daily_limit": null,
+        "unlimited": false,
+        "source_displayed_limit": null,
+        "raw_status": "限大额",
+        "raw_limit": null
+      },
+      "fees": {
+        "management": 0.6,
+        "custody": 0.2,
+        "sales": 0.25,
+        "total": 1.05,
+        "subscription_standard": 0.0
+      },
+      "warnings": []
+    },
     "019172": {
-      "sha256": "92523e24dfd1bf504d66e6462795f7e5cf3c641e79101eb72446402a3e4623fb",
+      "sha256": "48e1f771aff86c5fca2e371f22c805737c5e3184e9d19e3688388e4b858e59c9",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -288,7 +288,7 @@
       "warnings": []
     },
     "019173": {
-      "sha256": "b92db7e103ffd875bad184cbdce309a8a5317e95738ca6e9d6b6ac7a70c8e160",
+      "sha256": "fcb285bdf4a5d81f37d9d60624713f8db8f35b9e0560b772e3fb04b6ca59140f",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -306,27 +306,8 @@
       },
       "warnings": []
     },
-    "016453": {
-      "sha256": "52b4033381f64e7c25ade56e2d0cebdca76dbe1f2d0a8cd2086aa989d0648678",
-      "reference": {
-        "status": "limited",
-        "daily_limit": 10.0,
-        "unlimited": false,
-        "source_displayed_limit": 10.0,
-        "raw_status": "限大额",
-        "raw_limit": "10.00元"
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.1,
-        "total": 0.75,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
     "016452": {
-      "sha256": "ec98d4619f80f1d7ea3ad86f07c20905c9fd1874f7decbc0a1b2726b62f3d8f1",
+      "sha256": "2788eb77aa60b142333f72659bc9753e4f8bc8064c59c76f854d35d6329d7479",
       "reference": {
         "status": "limited",
         "daily_limit": 10.0,
@@ -344,8 +325,27 @@
       },
       "warnings": []
     },
+    "016453": {
+      "sha256": "d8c9ad3eaca3c19ee465e660c1d58f570572005110caaa11cd0091518656ac72",
+      "reference": {
+        "status": "limited",
+        "daily_limit": 10.0,
+        "unlimited": false,
+        "source_displayed_limit": 10.0,
+        "raw_status": "限大额",
+        "raw_limit": "10.00元"
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.15,
+        "sales": 0.1,
+        "total": 0.75,
+        "subscription_standard": 0.0
+      },
+      "warnings": []
+    },
     "021000": {
-      "sha256": "8f08c05ec62a71017cbabb555978bde109bf75f2e45325098abe36eb512477be",
+      "sha256": "e6cdcbdce338d72267b55a9b648922fa4289bff652a862ab52e2a875aa96d82b",
       "reference": {
         "status": "limited",
         "daily_limit": null,
@@ -364,7 +364,7 @@
       "warnings": []
     },
     "019736": {
-      "sha256": "16be80cd28163a2540a06af75dc18c5267dae002b4f0fa33a2c7ab9f07b9bca6",
+      "sha256": "96453acf91b8a3a34a5ae7757775de718efe65dc119acd11db9a216d02347c9c",
       "reference": {
         "status": "limited",
         "daily_limit": 10.0,
@@ -383,7 +383,7 @@
       "warnings": []
     },
     "019737": {
-      "sha256": "a981402d487b6111382320c35d42f2da293409aa05dcbed9e86f1c0ebf6469a4",
+      "sha256": "53bc220265afaad6cab8fc710fa40bbc50fc6944a46839a0dc7bc1e35f8425e2",
       "reference": {
         "status": "limited",
         "daily_limit": 10.0,
@@ -420,25 +420,6 @@
       },
       "warnings": []
     },
-    "019524": {
-      "sha256": "2a7dca52d1a2f96976d616b952fc819484038ec8f9f9d88317132e9717fe62ba",
-      "reference": {
-        "status": "limited",
-        "daily_limit": 5.0,
-        "unlimited": false,
-        "source_displayed_limit": 5.0,
-        "raw_status": "限大额",
-        "raw_limit": "5.00元"
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.0,
-        "total": 0.65,
-        "subscription_standard": 1.2
-      },
-      "warnings": []
-    },
     "019442": {
       "sha256": "18c264c7b7464368b7cc315eacc5e4aecc70282d493cd76895c00fc98dc55e37",
       "reference": {
@@ -458,8 +439,27 @@
       },
       "warnings": []
     },
+    "019524": {
+      "sha256": "aa091f102544574ca027c6218524228badcd7aa850f3ee058f59053380bccb65",
+      "reference": {
+        "status": "limited",
+        "daily_limit": 5.0,
+        "unlimited": false,
+        "source_displayed_limit": 5.0,
+        "raw_status": "限大额",
+        "raw_limit": "5.00元"
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.15,
+        "sales": 0.0,
+        "total": 0.65,
+        "subscription_standard": 1.2
+      },
+      "warnings": []
+    },
     "019525": {
-      "sha256": "4e538d74fcd7c01aee7f0af8ff9679029df68a14290fd2fc1fe26a2ee041064b",
+      "sha256": "6ffbb36e8a8a0f31a0cd018cfb3220949b308dca76a526f1757aa0c7931bb63e",
       "reference": {
         "status": "limited",
         "daily_limit": 5.0,
@@ -478,7 +478,7 @@
       "warnings": []
     },
     "022664": {
-      "sha256": "64078c89ef734505a2ba575cbd1e915e5d56a8fd3e5821f0e935a88ab5f99a42",
+      "sha256": "0fbb150ca2570553b06e18ae119441a3b9d04117ddc007199fdfb3aacf92bdfc",
       "reference": {
         "status": "limited",
         "daily_limit": 5.0,
@@ -497,7 +497,7 @@
       "warnings": []
     },
     "000834": {
-      "sha256": "50baea751cf97fb30cb15b361aab369aed3074218ac1fb2467bdf210d3b7dcbc",
+      "sha256": "089de17de16d4c70462944d5367e892fada73e64851d16ec66f2cba57053325e",
       "reference": {
         "status": "limited",
         "daily_limit": 5.0,
@@ -516,7 +516,7 @@
       "warnings": []
     },
     "008971": {
-      "sha256": "8def92bec7ea86d705ccda54d192cc420b475eba6d316a26b41efa679efc01c1",
+      "sha256": "a76827acd0bcb74b33cf1df4a0be93b1e15d16a9582ce64490b4f8ff2284f6f6",
       "reference": {
         "status": "limited",
         "daily_limit": 5.0,
@@ -648,25 +648,6 @@
       },
       "warnings": []
     },
-    "006479": {
-      "sha256": "758b205606edd8bc0ee60674ea94e5bcb868dfbdab7f9301d8111f2784ad7800",
-      "reference": {
-        "status": "limited",
-        "daily_limit": 5.0,
-        "unlimited": false,
-        "source_displayed_limit": 5.0,
-        "raw_status": "限大额",
-        "raw_limit": "5.00元"
-      },
-      "fees": {
-        "management": 0.8,
-        "custody": 0.2,
-        "sales": 0.2,
-        "total": 1.2,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
     "270042": {
       "sha256": "2b5b4398f73c51cb62804f1a7101d7ee80fb562166f226b8f2bd3ec24d9906e4",
       "reference": {
@@ -686,8 +667,27 @@
       },
       "warnings": []
     },
+    "006479": {
+      "sha256": "758b205606edd8bc0ee60674ea94e5bcb868dfbdab7f9301d8111f2784ad7800",
+      "reference": {
+        "status": "limited",
+        "daily_limit": 5.0,
+        "unlimited": false,
+        "source_displayed_limit": 5.0,
+        "raw_status": "限大额",
+        "raw_limit": "5.00元"
+      },
+      "fees": {
+        "management": 0.8,
+        "custody": 0.2,
+        "sales": 0.2,
+        "total": 1.2,
+        "subscription_standard": 0.0
+      },
+      "warnings": []
+    },
     "015299": {
-      "sha256": "4402eb169fc9f3dd5e8c6a7076fe632888581f5b2ad1779b5bf332826dfb781e",
+      "sha256": "e33045642ddc542fa1b2b11a09aa1a77ba4519ae72f45bc63338744ba4bb1dc9",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -706,7 +706,7 @@
       "warnings": []
     },
     "015300": {
-      "sha256": "a02fcad314ce9667536cfd78867cdf9b045fb82b70ed7bf87d50b01d2302ff85",
+      "sha256": "350d1670594b4967169a0fad50bd420808bc0a3b87640c498f6532eeb496cfea",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -725,7 +725,7 @@
       "warnings": []
     },
     "161130": {
-      "sha256": "df697a987d534e238020f1f588a78c6da71117aa2bde105ad7fb09198c26c0ce",
+      "sha256": "3fc041db08d512f86795ab8084ab41900927833aea933c2ed2a733b0d0ccdb17",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -744,7 +744,7 @@
       "warnings": []
     },
     "012870": {
-      "sha256": "fc33a358e00533a8b2299040ec89c1ae6bf0a6d687b72531a0c9901d99720d8a",
+      "sha256": "f0b89861e1e1bfe0fb31bc75351ff3de1473b334e50f4a6691a7bbb12d7c0f55",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -800,6 +800,25 @@
       },
       "warnings": []
     },
+    "021838": {
+      "sha256": "f7f8dae800510717cb93c18e9297ad091ddd690d9fd164fe4c64e18df106e0ea",
+      "reference": {
+        "status": "paused",
+        "daily_limit": 0,
+        "unlimited": false,
+        "source_displayed_limit": null,
+        "raw_status": "暂停申购",
+        "raw_limit": null
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.1,
+        "sales": 0.1,
+        "total": 0.7,
+        "subscription_standard": 0.0
+      },
+      "warnings": []
+    },
     "016055": {
       "sha256": "b169a1fedf5db9f4a7d6dc80ac38725a0478a4852df59722e55adb920eaece8a",
       "reference": {
@@ -819,21 +838,97 @@
       },
       "warnings": []
     },
-    "021838": {
-      "sha256": "f7f8dae800510717cb93c18e9297ad091ddd690d9fd164fe4c64e18df106e0ea",
+    "019547": {
+      "sha256": "59f58004be30d5b6134d99f59d1c242196fb64019c4d39218ab4177d87575d66",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
         "unlimited": false,
-        "source_displayed_limit": null,
+        "source_displayed_limit": 10.0,
         "raw_status": "暂停申购",
-        "raw_limit": null
+        "raw_limit": "10.00元"
       },
       "fees": {
         "management": 0.5,
-        "custody": 0.1,
+        "custody": 0.15,
+        "sales": 0.0,
+        "total": 0.65,
+        "subscription_standard": 1.2
+      },
+      "warnings": []
+    },
+    "019548": {
+      "sha256": "a7e8617e29154ed4704b953b77053df8b7eab8c2c4c058f80bcd833be30b9cab",
+      "reference": {
+        "status": "paused",
+        "daily_limit": 0,
+        "unlimited": false,
+        "source_displayed_limit": 10.0,
+        "raw_status": "暂停申购",
+        "raw_limit": "10.00元"
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.15,
+        "sales": 0.4,
+        "total": 1.05,
+        "subscription_standard": 0.0
+      },
+      "warnings": []
+    },
+    "018966": {
+      "sha256": "f96753a1cbfab491d884af251f0166683a1350a9b856f222d837765fc89c7d5b",
+      "reference": {
+        "status": "paused",
+        "daily_limit": 0,
+        "unlimited": false,
+        "source_displayed_limit": 10.0,
+        "raw_status": "暂停申购",
+        "raw_limit": "10.00元"
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.15,
+        "sales": 0.0,
+        "total": 0.65,
+        "subscription_standard": 1.2
+      },
+      "warnings": []
+    },
+    "018967": {
+      "sha256": "be76db8ecc60439cfd2d460069e984c794eb3f8cb7bcff7586e2d89e4fa4f696",
+      "reference": {
+        "status": "paused",
+        "daily_limit": 0,
+        "unlimited": false,
+        "source_displayed_limit": 10.0,
+        "raw_status": "暂停申购",
+        "raw_limit": "10.00元"
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.15,
+        "sales": 0.4,
+        "total": 1.05,
+        "subscription_standard": 0.0
+      },
+      "warnings": []
+    },
+    "021773": {
+      "sha256": "d3ef5b7934971da9bc952fdcf639461aabc0fb4f4643f39254d11b5e35b704b7",
+      "reference": {
+        "status": "paused",
+        "daily_limit": 0,
+        "unlimited": false,
+        "source_displayed_limit": 10.0,
+        "raw_status": "暂停申购",
+        "raw_limit": "10.00元"
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.15,
         "sales": 0.1,
-        "total": 0.7,
+        "total": 0.75,
         "subscription_standard": 0.0
       },
       "warnings": []
@@ -857,103 +952,8 @@
       },
       "warnings": []
     },
-    "019547": {
-      "sha256": "8c983ecbf1ec4a3e82037c4f986d6f97d6e6cbc81c5304922da650a1480c415a",
-      "reference": {
-        "status": "paused",
-        "daily_limit": 0,
-        "unlimited": false,
-        "source_displayed_limit": 10.0,
-        "raw_status": "暂停申购",
-        "raw_limit": "10.00元"
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.0,
-        "total": 0.65,
-        "subscription_standard": 1.2
-      },
-      "warnings": []
-    },
-    "019548": {
-      "sha256": "a2a1f194c23a023b5c705775f69c935d3813c1bc4be80c7097f2b4d4f3bee6cd",
-      "reference": {
-        "status": "paused",
-        "daily_limit": 0,
-        "unlimited": false,
-        "source_displayed_limit": 10.0,
-        "raw_status": "暂停申购",
-        "raw_limit": "10.00元"
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.4,
-        "total": 1.05,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
-    "018966": {
-      "sha256": "aa584168a2e47a952dee9a5f504a292f7020d307fd1a3f781d3380e6d3b2d86a",
-      "reference": {
-        "status": "paused",
-        "daily_limit": 0,
-        "unlimited": false,
-        "source_displayed_limit": 10.0,
-        "raw_status": "暂停申购",
-        "raw_limit": "10.00元"
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.0,
-        "total": 0.65,
-        "subscription_standard": 1.2
-      },
-      "warnings": []
-    },
-    "018967": {
-      "sha256": "dc7a0fcfd870ca3f776f235c2ab27bcd7d31be2cbd481dcc5989ff75e1f0a189",
-      "reference": {
-        "status": "paused",
-        "daily_limit": 0,
-        "unlimited": false,
-        "source_displayed_limit": 10.0,
-        "raw_status": "暂停申购",
-        "raw_limit": "10.00元"
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.4,
-        "total": 1.05,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
-    "021773": {
-      "sha256": "d2e139280dee52e010331d4af6861068db1c8daf8e698ced098fc57c632f1b0a",
-      "reference": {
-        "status": "paused",
-        "daily_limit": 0,
-        "unlimited": false,
-        "source_displayed_limit": 10.0,
-        "raw_status": "暂停申购",
-        "raw_limit": "10.00元"
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.1,
-        "total": 0.75,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
     "040046": {
-      "sha256": "89a7c227fa389ddb0a043ef9cb7b405a8a0fcbc14b2e081bd2799a002035a872",
+      "sha256": "b1189827f978dcca3999b17223428221da00114894cdacd0c59f37ddeb5446b7",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -972,7 +972,7 @@
       "warnings": []
     },
     "014978": {
-      "sha256": "4294f138b41bc421b97b29ccc30c30374a89067d05cdf4424594455ebbd6225b",
+      "sha256": "214c79cb3796862307ab1f262a566a0b182fce1a2c32ccd78590833bf8748a89",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
