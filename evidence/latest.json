@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T13:48:47+08:00",
+  "checked_at": "2026-12-27T21:20:59+08:00",
   "source": "https://fundf10.eastmoney.com",
   "facts": {
     "017641": {
@@ -78,25 +78,6 @@
       },
       "warnings": []
     },
-    "017028": {
-      "sha256": "afb6e5f48fe7ef93b4210913ef438e8fb66c4ed67cbb0b1166b58f7bd51c58c0",
-      "reference": {
-        "status": "paused",
-        "daily_limit": 0,
-        "unlimited": false,
-        "source_displayed_limit": 10000.0,
-        "raw_status": "暂停申购",
-        "raw_limit": "1.00万元"
-      },
-      "fees": {
-        "management": 0.6,
-        "custody": 0.15,
-        "sales": 0.0,
-        "total": 0.75,
-        "subscription_standard": 1.0
-      },
-      "warnings": []
-    },
     "018738": {
       "sha256": "1af9e40239ee1aa1ff72acbcc8b686255d570bfb3d7f1f4f92aceaa9b57c358b",
       "reference": {
@@ -113,6 +94,25 @@
         "sales": 0.01,
         "total": 0.81,
         "subscription_standard": 0.0
+      },
+      "warnings": []
+    },
+    "017028": {
+      "sha256": "afb6e5f48fe7ef93b4210913ef438e8fb66c4ed67cbb0b1166b58f7bd51c58c0",
+      "reference": {
+        "status": "paused",
+        "daily_limit": 0,
+        "unlimited": false,
+        "source_displayed_limit": 10000.0,
+        "raw_status": "暂停申购",
+        "raw_limit": "1.00万元"
+      },
+      "fees": {
+        "management": 0.6,
+        "custody": 0.15,
+        "sales": 0.0,
+        "total": 0.75,
+        "subscription_standard": 1.0
       },
       "warnings": []
     },
@@ -344,25 +344,6 @@
       },
       "warnings": []
     },
-    "021000": {
-      "sha256": "13a7aed1514483700b09ae146f2a0ba66f248532a7d83636170ac90b2333025f",
-      "reference": {
-        "status": "limited",
-        "daily_limit": null,
-        "unlimited": false,
-        "source_displayed_limit": null,
-        "raw_status": "限大额",
-        "raw_limit": null
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.01,
-        "total": 0.66,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
     "019736": {
       "sha256": "592f9338dde1ce77af25f4eccf8b45c0b5bcb573fdeb66f184146fa1088b0d56",
       "reference": {
@@ -379,6 +360,25 @@
         "sales": 0.0,
         "total": 0.65,
         "subscription_standard": 1.2
+      },
+      "warnings": []
+    },
+    "021000": {
+      "sha256": "13a7aed1514483700b09ae146f2a0ba66f248532a7d83636170ac90b2333025f",
+      "reference": {
+        "status": "limited",
+        "daily_limit": null,
+        "unlimited": false,
+        "source_displayed_limit": null,
+        "raw_status": "限大额",
+        "raw_limit": null
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.15,
+        "sales": 0.01,
+        "total": 0.66,
+        "subscription_standard": 0.0
       },
       "warnings": []
     },
@@ -876,25 +876,6 @@
       },
       "warnings": []
     },
-    "019548": {
-      "sha256": "cbd06f9c2a066660d7087814ea46db497690d3c3ef46342955f136a45a729123",
-      "reference": {
-        "status": "paused",
-        "daily_limit": 0,
-        "unlimited": false,
-        "source_displayed_limit": 10.0,
-        "raw_status": "暂停申购",
-        "raw_limit": "10.00元"
-      },
-      "fees": {
-        "management": 0.5,
-        "custody": 0.15,
-        "sales": 0.4,
-        "total": 1.05,
-        "subscription_standard": 0.0
-      },
-      "warnings": []
-    },
     "018966": {
       "sha256": "fe93aacc25271d025af7ba0d87104c2d29ae417a4a72fede37d3fdac53ba0842",
       "reference": {
@@ -914,8 +895,8 @@
       },
       "warnings": []
     },
-    "018967": {
-      "sha256": "6297762e8dc780c750b2d6e9dfff86db4c4da066caef9ad318b8e39579ec76bd",
+    "019548": {
+      "sha256": "cbd06f9c2a066660d7087814ea46db497690d3c3ef46342955f136a45a729123",
       "reference": {
         "status": "paused",
         "daily_limit": 0,
@@ -948,6 +929,25 @@
         "custody": 0.15,
         "sales": 0.1,
         "total": 0.75,
+        "subscription_standard": 0.0
+      },
+      "warnings": []
+    },
+    "018967": {
+      "sha256": "6297762e8dc780c750b2d6e9dfff86db4c4da066caef9ad318b8e39579ec76bd",
+      "reference": {
+        "status": "paused",
+        "daily_limit": 0,
+        "unlimited": false,
+        "source_displayed_limit": 10.0,
+        "raw_status": "暂停申购",
+        "raw_limit": "10.00元"
+      },
+      "fees": {
+        "management": 0.5,
+        "custody": 0.15,
+        "sales": 0.4,
+        "total": 1.05,
         "subscription_standard": 0.0
       },
       "warnings": []
