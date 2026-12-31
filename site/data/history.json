@@ -1,5 +1,71 @@
 [
   {
+    "date": "2026-12-31T14:25:36+08:00",
+    "type": "run",
+    "title": "公开数据检查存在缺失",
+    "description": "公开来源：完整成功 52/53，部分成功 1，失败 0。支付宝记录单独核验；未知不会自动变成可买。"
+  },
+  {
+    "date": "2026-12-31T14:25:36+08:00",
+    "type": "reference",
+    "code": "016452",
+    "title": "016452 南方纳斯达克100指数发起 A · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "daily_limit": {
+        "before": 10.0,
+        "after": 2.0
+      }
+    }
+  },
+  {
+    "date": "2026-12-31T14:25:36+08:00",
+    "type": "reference",
+    "code": "016453",
+    "title": "016453 南方纳斯达克100指数发起 C · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "daily_limit": {
+        "before": 10.0,
+        "after": 2.0
+      }
+    }
+  },
+  {
+    "date": "2026-12-31T14:25:36+08:00",
+    "type": "reference",
+    "code": "019736",
+    "title": "019736 宝盈纳斯达克100指数发起 A · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "status": {
+        "before": "limited",
+        "after": "paused"
+      },
+      "daily_limit": {
+        "before": 10.0,
+        "after": 0
+      }
+    }
+  },
+  {
+    "date": "2026-12-31T14:25:36+08:00",
+    "type": "reference",
+    "code": "019737",
+    "title": "019737 宝盈纳斯达克100指数发起 C · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "status": {
+        "before": "limited",
+        "after": "paused"
+      },
+      "daily_limit": {
+        "before": 10.0,
+        "after": 0
+      }
+    }
+  },
+  {
     "date": "2026-12-30T14:33:09+08:00",
     "type": "run",
     "title": "公开数据检查存在缺失",
