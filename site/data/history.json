@@ -1,5 +1,54 @@
 [
   {
+    "date": "2027-01-01T14:57:58+08:00",
+    "type": "run",
+    "title": "公开数据检查存在缺失",
+    "description": "公开来源：完整成功 45/53，部分成功 8，失败 0。支付宝记录单独核验；未知不会自动变成可买。"
+  },
+  {
+    "date": "2027-01-01T14:57:58+08:00",
+    "type": "reference",
+    "code": "022664",
+    "title": "022664 华泰柏瑞纳斯达克100ETF发起式联接 I · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "status": {
+        "before": "limited",
+        "after": "paused"
+      },
+      "daily_limit": {
+        "before": 5.0,
+        "after": 0
+      }
+    }
+  },
+  {
+    "date": "2027-01-01T14:57:58+08:00",
+    "type": "reference",
+    "code": "000834",
+    "title": "000834 大成纳斯达克100ETF联接 A · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "daily_limit": {
+        "before": 5.0,
+        "after": 2.0
+      }
+    }
+  },
+  {
+    "date": "2027-01-01T14:57:58+08:00",
+    "type": "reference",
+    "code": "008971",
+    "title": "008971 大成纳斯达克100ETF联接 C · 公开参考变化",
+    "description": "仅记录本来源字段变化，不代表支付宝已恢复或调整额度。",
+    "changes": {
+      "daily_limit": {
+        "before": 5.0,
+        "after": 2.0
+      }
+    }
+  },
+  {
     "date": "2026-12-31T14:25:36+08:00",
     "type": "run",
     "title": "公开数据检查存在缺失",
