@@ -1,17 +1,22 @@
 {
   "mode": "collected",
   "status": "partial",
-  "last_attempt_at": "2027-01-01T14:57:58+08:00",
+  "last_attempt_at": "2027-01-02T14:21:47+08:00",
   "last_success_at": null,
   "source": "eastmoney",
-  "succeeded": 45,
-  "partial": 8,
-  "failed": 0,
+  "succeeded": 35,
+  "partial": 14,
+  "failed": 4,
   "total": 53,
-  "reference_updated": 53,
+  "reference_updated": 49,
   "alipay_status": "not_connected",
   "alipay_records_accepted": 0,
-  "message": "公开来源：完整成功 45/53，部分成功 8，失败 0。支付宝记录单独核验；未知不会自动变成可买。",
+  "message": "公开来源：完整成功 35/53，部分成功 14，失败 4。支付宝记录单独核验；未知不会自动变成可买。",
   "warnings": [],
-  "errors": {}
+  "errors": {
+    "019172": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
+    "019736": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
+    "019442": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained.",
+    "040046": "ConnectionError: source unavailable or parser rejected page; prior timestamps retained."
+  }
 }
